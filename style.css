@@ -1,0 +1,23 @@
+body {
+  font-family: Georgia, serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background-color: #fdf8f3;
+  color: #3a2e2a;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #c0623b;
+  text-align: center;
+}
+
+h2 {
+  border-bottom: 2px solid #c0623b;
+  padding-bottom: 4px;
+}
+
+h3 {
+  color: #7a5c4f;
+}
